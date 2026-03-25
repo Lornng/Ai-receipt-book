@@ -1,0 +1,34 @@
+# ── Node.js ──────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ── Next.js ──────────────────────────────────────────────
+frontend/.next/
+frontend/out/
+
+# ── Environment variables (NEVER commit these) ───────────
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+
+# ── Python ───────────────────────────────────────────────
+ai-service/venv/
+ai-service/__pycache__/
+ai-service/*.pyc
+ai-service/*.pyo
+*.pycache
+
+# ── OS / Editor ──────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ── Misc ─────────────────────────────────────────────────
+*.log
+dist/
+build/
